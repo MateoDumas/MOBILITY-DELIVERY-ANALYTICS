@@ -1,0 +1,9 @@
+# Fix GitHub language detection: HTML reports and CSV data were hiding Python
+reports/figures/** linguist-vendored
+reports/**.html linguist-vendored
+data/** linguist-vendored
+*.csv linguist-vendored
+*.html linguist-vendored
+
+# Keep Python as primary language
+*.py linguist-language=Python
