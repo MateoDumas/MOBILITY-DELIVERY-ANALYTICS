@@ -1,0 +1,181 @@
+driver_id,name,vehicle_type,hire_date,zone_base,rating_avg_historic,total_deliveries_historic,status
+D0001,Driver 1,Bici,2022-06-11,Puerto Madero,4.28,382,Active
+D0002,Driver 2,Moto,2021-09-05,Colegiales,5.0,428,Active
+D0003,Driver 3,Moto,2022-03-04,Recoleta,4.55,397,Active
+D0004,Driver 4,Moto,2022-09-14,Caballito,4.73,386,Active
+D0005,Driver 5,Moto,2021-12-04,Núñez,4.23,410,Active
+D0006,Driver 6,Moto,2023-09-27,Recoleta,4.98,384,Active
+D0007,Driver 7,Moto,2023-08-03,Belgrano,4.87,414,Active
+D0008,Driver 8,Moto,2023-07-08,Almagro,4.6,402,Active
+D0009,Driver 9,Auto,2023-07-22,Flores,4.78,406,Active
+D0010,Driver 10,Moto,2021-09-10,Caballito,3.95,380,Active
+D0011,Driver 11,Moto,2023-05-22,Recoleta,5.0,410,Active
+D0012,Driver 12,Auto,2023-05-20,Belgrano,4.92,382,Active
+D0013,Driver 13,Moto,2022-06-05,Palermo,4.34,361,Active
+D0014,Driver 14,Moto,2022-11-10,Caballito,4.0,410,Active
+D0015,Driver 15,Bici,2021-12-21,Núñez,5.0,400,Active
+D0016,Driver 16,Auto,2022-11-14,Recoleta,4.53,420,Active
+D0017,Driver 17,Bici,2023-01-11,Recoleta,4.86,402,Active
+D0018,Driver 18,Moto,2022-03-29,Palermo,4.94,389,Active
+D0019,Driver 19,Bici,2022-09-19,La Boca,4.69,416,Active
+D0020,Driver 20,Moto,2022-02-19,Palermo,4.1,401,Active
+D0021,Driver 21,Bici,2023-03-27,Colegiales,4.76,432,Active
+D0022,Driver 22,Moto,2023-10-16,Palermo,4.71,400,Active
+D0023,Driver 23,Moto,2021-10-12,Puerto Madero,4.38,398,Active
+D0024,Driver 24,Moto,2022-03-12,San Telmo,4.33,374,Active
+D0025,Driver 25,Bici,2022-04-10,Belgrano,4.7,416,Active
+D0026,Driver 26,Moto,2023-05-23,Palermo,4.82,434,Inactive
+D0027,Driver 27,Bici,2022-06-02,Palermo,4.11,384,Active
+D0028,Driver 28,Moto,2023-02-04,Núñez,4.86,387,Active
+D0029,Driver 29,Moto,2021-09-15,Recoleta,5.0,373,Active
+D0030,Driver 30,Moto,2023-07-03,Chacarita,4.2,420,Active
+D0031,Driver 31,Bici,2023-01-01,Puerto Madero,4.43,403,Active
+D0032,Driver 32,Bici,2023-03-24,Recoleta,4.93,425,Active
+D0033,Driver 33,Moto,2023-10-09,Colegiales,4.7,408,Inactive
+D0034,Driver 34,Moto,2022-02-26,Puerto Madero,4.16,399,Active
+D0035,Driver 35,Bici,2021-09-09,Chacarita,4.52,400,Active
+D0036,Driver 36,Bici,2023-02-19,Chacarita,4.51,397,Active
+D0037,Driver 37,Moto,2023-07-26,Palermo,4.29,385,Active
+D0038,Driver 38,Auto,2022-06-30,Chacarita,5.0,386,Inactive
+D0039,Driver 39,Moto,2022-04-13,La Boca,4.24,383,Active
+D0040,Driver 40,Bici,2022-07-20,Villa Crespo,4.85,409,Active
+D0041,Driver 41,Bici,2023-05-02,Belgrano,4.92,368,Active
+D0042,Driver 42,Moto,2021-11-18,Chacarita,4.95,396,Active
+D0043,Driver 43,Moto,2023-09-10,Villa Urquiza,3.74,434,Active
+D0044,Driver 44,Bici,2021-09-20,Recoleta,4.27,378,Active
+D0045,Driver 45,Moto,2022-08-08,Belgrano,4.2,390,Active
+D0046,Driver 46,Moto,2021-09-14,Chacarita,4.17,400,Inactive
+D0047,Driver 47,Moto,2022-01-22,Recoleta,4.36,421,Active
+D0048,Driver 48,Bici,2022-03-13,Flores,5.0,400,Active
+D0049,Driver 49,Bici,2023-09-27,Almagro,4.87,413,Active
+D0050,Driver 50,Moto,2023-06-14,Villa Crespo,4.72,388,Active
+D0051,Driver 51,Moto,2022-06-30,Chacarita,5.0,406,Active
+D0052,Driver 52,Moto,2022-10-31,Chacarita,5.0,408,Active
+D0053,Driver 53,Auto,2021-10-24,Villa Crespo,4.58,406,Active
+D0054,Driver 54,Bici,2022-02-10,San Telmo,4.8,410,Active
+D0055,Driver 55,Moto,2021-10-24,Palermo,4.66,363,Active
+D0056,Driver 56,Moto,2022-06-29,Palermo,4.31,385,Active
+D0057,Driver 57,Moto,2022-11-14,Palermo,4.78,385,Active
+D0058,Driver 58,Moto,2022-07-10,Núñez,4.89,397,Active
+D0059,Driver 59,Bici,2022-06-19,Caballito,5.0,415,Active
+D0060,Driver 60,Moto,2022-08-14,Villa Crespo,4.03,401,Active
+D0061,Driver 61,Bici,2023-06-02,Puerto Madero,3.85,398,Active
+D0062,Driver 62,Moto,2023-01-07,Barracas,4.91,419,Active
+D0063,Driver 63,Moto,2021-12-03,Palermo,5.0,373,Active
+D0064,Driver 64,Bici,2022-11-15,San Telmo,4.69,390,Active
+D0065,Driver 65,Moto,2022-06-12,Caballito,4.51,424,Active
+D0066,Driver 66,Moto,2021-12-21,Recoleta,4.41,448,Active
+D0067,Driver 67,Bici,2022-07-26,Colegiales,4.93,414,Active
+D0068,Driver 68,Moto,2021-11-30,Palermo,4.42,409,Active
+D0069,Driver 69,Moto,2022-07-14,Puerto Madero,4.3,375,Active
+D0070,Driver 70,Bici,2022-08-04,Belgrano,4.7,411,Active
+D0071,Driver 71,Moto,2023-03-03,Núñez,4.51,382,Active
+D0072,Driver 72,Moto,2022-04-16,Villa Urquiza,4.4,387,Active
+D0073,Driver 73,Moto,2022-10-18,Caballito,3.82,390,Active
+D0074,Driver 74,Moto,2022-02-17,Recoleta,4.05,404,Active
+D0075,Driver 75,Bici,2021-09-14,Colegiales,4.32,378,Active
+D0076,Driver 76,Moto,2022-04-14,Puerto Madero,4.8,425,Active
+D0077,Driver 77,Moto,2022-02-05,Caballito,4.84,392,Inactive
+D0078,Driver 78,Auto,2023-10-26,Recoleta,4.05,418,Active
+D0079,Driver 79,Bici,2023-05-04,Recoleta,4.18,393,Active
+D0080,Driver 80,Moto,2023-04-22,Barracas,4.62,392,Active
+D0081,Driver 81,Moto,2023-05-09,Núñez,4.24,400,Active
+D0082,Driver 82,Moto,2022-08-27,Caballito,4.83,406,Active
+D0083,Driver 83,Moto,2023-04-06,Chacarita,4.15,402,Active
+D0084,Driver 84,Moto,2022-10-23,Chacarita,4.44,422,Active
+D0085,Driver 85,Moto,2023-04-23,Belgrano,4.78,427,Active
+D0086,Driver 86,Moto,2023-01-23,Palermo,3.96,418,Active
+D0087,Driver 87,Moto,2022-09-23,Palermo,3.98,401,Active
+D0088,Driver 88,Bici,2022-11-11,Recoleta,4.47,419,Active
+D0089,Driver 89,Moto,2022-04-26,Flores,4.19,389,Active
+D0090,Driver 90,Bici,2023-06-25,Almagro,4.96,421,Active
+D0091,Driver 91,Moto,2021-07-23,Puerto Madero,5.0,383,Active
+D0092,Driver 92,Moto,2022-11-14,Villa Crespo,3.86,379,Active
+D0093,Driver 93,Bici,2023-03-17,Recoleta,4.55,402,Active
+D0094,Driver 94,Bici,2022-05-18,Barracas,4.75,418,Active
+D0095,Driver 95,Moto,2023-09-07,Villa Crespo,4.19,385,Active
+D0096,Driver 96,Moto,2023-07-18,Recoleta,4.65,391,Active
+D0097,Driver 97,Moto,2021-10-24,Caballito,4.35,419,Active
+D0098,Driver 98,Moto,2023-09-07,Almagro,4.33,410,Active
+D0099,Driver 99,Bici,2023-02-03,La Boca,4.58,390,Active
+D0100,Driver 100,Moto,2022-09-03,Barracas,4.49,412,Active
+D0101,Driver 101,Moto,2022-06-19,Puerto Madero,4.52,402,Active
+D0102,Driver 102,Auto,2022-12-07,Almagro,4.67,388,Active
+D0103,Driver 103,Auto,2023-04-11,Palermo,4.4,405,Active
+D0104,Driver 104,Bici,2022-04-14,Caballito,4.42,403,Active
+D0105,Driver 105,Moto,2023-10-21,Belgrano,4.13,409,Active
+D0106,Driver 106,Auto,2022-08-13,Barracas,4.59,398,Active
+D0107,Driver 107,Moto,2022-06-26,Palermo,4.33,385,Active
+D0108,Driver 108,Moto,2022-03-06,Puerto Madero,3.92,395,Active
+D0109,Driver 109,Bici,2022-12-23,Recoleta,4.6,401,Active
+D0110,Driver 110,Auto,2022-09-22,Palermo,4.36,408,Active
+D0111,Driver 111,Moto,2022-08-28,Recoleta,4.22,397,Active
+D0112,Driver 112,Moto,2022-08-11,Caballito,4.49,356,Active
+D0113,Driver 113,Moto,2022-09-16,Núñez,4.69,424,Active
+D0114,Driver 114,Moto,2022-10-10,Puerto Madero,4.34,394,Active
+D0115,Driver 115,Moto,2022-11-21,Villa Crespo,4.33,399,Inactive
+D0116,Driver 116,Bici,2021-08-31,Recoleta,4.41,413,Active
+D0117,Driver 117,Bici,2022-07-11,Belgrano,4.42,355,Active
+D0118,Driver 118,Bici,2023-01-12,Belgrano,4.47,380,Active
+D0119,Driver 119,Moto,2023-02-26,Flores,4.7,403,Active
+D0120,Driver 120,Bici,2022-11-06,La Boca,4.45,377,Active
+D0121,Driver 121,Bici,2023-11-07,Chacarita,4.58,385,Inactive
+D0122,Driver 122,Moto,2023-06-02,Recoleta,5.0,370,Active
+D0123,Driver 123,Auto,2022-09-06,Belgrano,4.48,434,Active
+D0124,Driver 124,Moto,2023-04-07,Villa Crespo,3.87,419,Active
+D0125,Driver 125,Moto,2023-03-06,Villa Crespo,5.0,397,Active
+D0126,Driver 126,Moto,2022-02-10,Belgrano,4.72,389,Active
+D0127,Driver 127,Bici,2023-09-16,Caballito,4.86,395,Active
+D0128,Driver 128,Bici,2022-11-30,Caballito,4.61,394,Active
+D0129,Driver 129,Moto,2023-09-09,Recoleta,4.95,392,Active
+D0130,Driver 130,Moto,2023-02-04,Colegiales,4.39,405,Active
+D0131,Driver 131,Moto,2021-07-23,Belgrano,4.76,375,Active
+D0132,Driver 132,Moto,2022-07-07,Palermo,4.15,389,Active
+D0133,Driver 133,Moto,2022-06-25,Barracas,4.49,432,Active
+D0134,Driver 134,Bici,2022-05-22,Puerto Madero,5.0,443,Inactive
+D0135,Driver 135,Moto,2022-02-11,Puerto Madero,4.33,404,Active
+D0136,Driver 136,Moto,2023-09-13,Caballito,4.41,379,Active
+D0137,Driver 137,Moto,2021-09-19,Puerto Madero,3.7,398,Active
+D0138,Driver 138,Moto,2023-02-22,Villa Crespo,4.64,400,Active
+D0139,Driver 139,Bici,2023-04-13,Belgrano,4.91,390,Active
+D0140,Driver 140,Moto,2023-08-24,Villa Crespo,4.46,419,Active
+D0141,Driver 141,Moto,2023-08-03,La Boca,4.32,399,Active
+D0142,Driver 142,Moto,2023-09-20,Caballito,3.96,366,Active
+D0143,Driver 143,Moto,2022-11-29,Palermo,4.06,368,Active
+D0144,Driver 144,Moto,2023-10-24,Belgrano,4.15,392,Active
+D0145,Driver 145,Moto,2022-05-22,Núñez,4.21,396,Active
+D0146,Driver 146,Moto,2023-05-11,Palermo,4.08,432,Active
+D0147,Driver 147,Bici,2022-12-26,Recoleta,4.4,405,Active
+D0148,Driver 148,Moto,2023-05-15,Villa Crespo,4.76,404,Active
+D0149,Driver 149,Moto,2022-01-10,San Telmo,4.81,397,Active
+D0150,Driver 150,Moto,2022-12-30,San Telmo,4.65,405,Active
+D0151,Driver 151,Moto,2023-03-21,Puerto Madero,4.35,362,Active
+D0152,Driver 152,Moto,2023-01-27,San Telmo,4.33,391,Active
+D0153,Driver 153,Moto,2021-10-30,Villa Urquiza,4.62,396,Active
+D0154,Driver 154,Moto,2021-08-19,Barracas,4.39,385,Active
+D0155,Driver 155,Moto,2021-10-07,Villa Crespo,4.66,393,Inactive
+D0156,Driver 156,Moto,2022-01-02,San Telmo,4.79,384,Active
+D0157,Driver 157,Bici,2021-07-20,Chacarita,4.28,407,Active
+D0158,Driver 158,Moto,2023-02-24,Almagro,4.0,383,Active
+D0159,Driver 159,Moto,2023-05-21,Chacarita,4.99,405,Active
+D0160,Driver 160,Moto,2021-12-10,Palermo,4.31,390,Active
+D0161,Driver 161,Moto,2022-03-24,Palermo,4.01,431,Active
+D0162,Driver 162,Bici,2023-07-14,Palermo,5.0,367,Active
+D0163,Driver 163,Moto,2021-10-23,Barracas,4.15,382,Active
+D0164,Driver 164,Moto,2021-11-29,Chacarita,4.7,413,Active
+D0165,Driver 165,Moto,2021-11-05,Chacarita,4.79,389,Active
+D0166,Driver 166,Moto,2022-05-25,Puerto Madero,4.36,380,Active
+D0167,Driver 167,Moto,2023-03-10,Puerto Madero,4.14,414,Inactive
+D0168,Driver 168,Moto,2023-11-24,Belgrano,4.57,380,Active
+D0169,Driver 169,Auto,2021-10-05,Palermo,4.42,386,Active
+D0170,Driver 170,Moto,2023-01-30,Recoleta,4.48,379,Active
+D0171,Driver 171,Moto,2023-02-17,Chacarita,5.0,428,Active
+D0172,Driver 172,Auto,2021-08-12,Recoleta,3.97,429,Active
+D0173,Driver 173,Bici,2022-12-13,Colegiales,4.32,401,Active
+D0174,Driver 174,Auto,2021-09-22,Belgrano,4.66,382,Active
+D0175,Driver 175,Bici,2022-10-15,Recoleta,4.37,397,Active
+D0176,Driver 176,Moto,2022-10-13,Almagro,4.68,405,Active
+D0177,Driver 177,Auto,2021-08-13,Recoleta,4.37,350,Inactive
+D0178,Driver 178,Moto,2022-04-18,Belgrano,4.63,392,Active
+D0179,Driver 179,Moto,2021-10-18,Recoleta,4.81,431,Active
+D0180,Driver 180,Moto,2022-01-30,San Telmo,4.5,415,Active

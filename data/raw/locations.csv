@@ -1,0 +1,16 @@
+location_id,zone,district,lat,lon,is_restaurant_hub,avg_traffic_index
+L001,Palermo,CABA,-34.58431,-58.428289,True,0.83
+L002,Recoleta,CABA,-34.583796,-58.388559,True,0.92
+L003,Belgrano,CABA,-34.563421,-58.451791,True,0.82
+L004,Caballito,CABA,-34.623437,-58.440536,False,0.84
+L005,Villa Crespo,CABA,-34.600007,-58.43671,False,0.7
+L006,San Telmo,CABA,-34.621211,-58.365605,False,0.76
+L007,La Boca,CABA,-34.623373,-58.357164,False,0.9
+L008,Puerto Madero,CABA,-34.612831,-58.365245,True,0.73
+L009,Núñez,CABA,-34.544765,-58.455442,False,0.91
+L010,Flores,CABA,-34.639777,-58.458904,False,0.87
+L011,Almagro,CABA,-34.600211,-58.417823,False,0.58
+L012,Barracas,CABA,-34.641162,-58.37707,False,0.59
+L013,Colegiales,CABA,-34.573573,-58.440984,False,0.64
+L014,Chacarita,CABA,-34.583399,-58.455383,False,0.87
+L015,Villa Urquiza,CABA,-34.567801,-58.484843,False,0.81
