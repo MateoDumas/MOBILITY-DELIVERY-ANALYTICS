@@ -1,0 +1,40 @@
+{
+  "raw_rows": {
+    "orders": 42170,
+    "customers": 3500,
+    "drivers": 180,
+    "payments": 42220,
+    "ratings": 31618
+  },
+  "clean_rows": {
+    "orders": 41807,
+    "customers": 3500,
+    "drivers": 180,
+    "payments": 42000,
+    "ratings": 31253
+  },
+  "issues_detected": {
+    "duplicate_order_ids": 340,
+    "negative_distances": 85,
+    "absurd_distances": 45,
+    "negative_order_value": 45,
+    "invalid_pickup_times": 67,
+    "invalid_delivery_times": 52,
+    "delivered_without_delivery_time": 40,
+    "cancelled_with_delivery_time": 40,
+    "invalid_ratings": 35,
+    "ratings_for_cancelled": 30
+  },
+  "cleaning_actions": [
+    "Dedup por order_id keep first",
+    "Distancias negativas/absurdas -> NaN -> mediana por zona",
+    "order_value <=0 -> NaN -> mediana por zona",
+    "Timestamps invalidos -> NaT",
+    "Delivered sin delivery_time eliminado",
+    "Cancelled con delivery_time -> NaT",
+    "Delivered sin driver eliminado",
+    "Ratings fuera 1-5 eliminados",
+    "Ratings para Cancelled eliminados",
+    "Dedup ratings por order_id"
+  ]
+}

@@ -1,0 +1,630 @@
+{
+  "peak_hours": [
+    11,
+    12,
+    13,
+    18,
+    19,
+    20,
+    21
+  ],
+  "critical_hours_high_delay": [
+    12,
+    13,
+    19,
+    20,
+    21
+  ],
+  "busiest_weekday": "Saturday",
+  "slowest_weekday": "Friday",
+  "bottleneck_zones": [],
+  "worst_delay_zones": [
+    {
+      "delivery_location": "Colegiales",
+      "delay_rate": 0.11238223418573351
+    },
+    {
+      "delivery_location": "Núñez",
+      "delay_rate": 0.11076115485564304
+    },
+    {
+      "delivery_location": "San Telmo",
+      "delay_rate": 0.10708973723351513
+    }
+  ],
+  "worst_delay_hours": [
+    {
+      "order_hour": 12,
+      "delay_flag": 0.1322049405306496
+    },
+    {
+      "order_hour": 19,
+      "delay_flag": 0.13178822994773914
+    },
+    {
+      "order_hour": 21,
+      "delay_flag": 0.12938596491228072
+    }
+  ],
+  "top_drivers_fastest": [
+    {
+      "driver_id": "D0116",
+      "n_delivered": 215,
+      "avg_time": 25.706976744186047,
+      "avg_rating": 4.734375
+    },
+    {
+      "driver_id": "D0002",
+      "n_delivered": 217,
+      "avg_time": 26.161290322580644,
+      "avg_rating": 4.756756756756757
+    },
+    {
+      "driver_id": "D0140",
+      "n_delivered": 213,
+      "avg_time": 26.342723004694836,
+      "avg_rating": 4.709677419354839
+    },
+    {
+      "driver_id": "D0051",
+      "n_delivered": 231,
+      "avg_time": 26.363636363636363,
+      "avg_rating": 4.751243781094527
+    },
+    {
+      "driver_id": "D0022",
+      "n_delivered": 232,
+      "avg_time": 26.45689655172414,
+      "avg_rating": 4.71859296482412
+    }
+  ],
+  "bottom_drivers": [
+    {
+      "driver_id": "D0180",
+      "n_delivered": 229,
+      "avg_time": 30.16593886462882,
+      "avg_rating": 4.585858585858586
+    },
+    {
+      "driver_id": "D0093",
+      "n_delivered": 220,
+      "avg_time": 29.345454545454544,
+      "avg_rating": 4.671957671957672
+    },
+    {
+      "driver_id": "D0163",
+      "n_delivered": 236,
+      "avg_time": 29.127118644067796,
+      "avg_rating": 4.6479591836734695
+    },
+    {
+      "driver_id": "D0122",
+      "n_delivered": 213,
+      "avg_time": 29.112676056338028,
+      "avg_rating": 4.728260869565218
+    },
+    {
+      "driver_id": "D0064",
+      "n_delivered": 218,
+      "avg_time": 28.96330275229358,
+      "avg_rating": 4.73224043715847
+    }
+  ],
+  "rating_by_delivery_time": [
+    {
+      "time_bin": "<20m",
+      "avg_rating": 4.921698340149146,
+      "count": 8314,
+      "pct_5stars": 92.1698340149146
+    },
+    {
+      "time_bin": "20-30m",
+      "avg_rating": 4.840957238132601,
+      "count": 12745,
+      "pct_5stars": 84.13495488426834
+    },
+    {
+      "time_bin": "30-40m",
+      "avg_rating": 4.582121212121212,
+      "count": 6600,
+      "pct_5stars": 58.833333333333336
+    },
+    {
+      "time_bin": "40-50m",
+      "avg_rating": 4.0823027718550104,
+      "count": 2345,
+      "pct_5stars": 22.643923240938165
+    },
+    {
+      "time_bin": ">50m",
+      "avg_rating": 3.688550840672538,
+      "count": 1249,
+      "pct_5stars": 3.682946357085669
+    }
+  ],
+  "hour_analysis": [
+    {
+      "order_hour": 0,
+      "total_orders": 504,
+      "delivered": 454,
+      "cancelled": 30,
+      "avg_delivery_time": 26.070484581497798,
+      "avg_distance": 2.5369047619047618,
+      "cancellation_rate": 5.952380952380952,
+      "demand_pct": 1.205539742148444,
+      "is_peak": false,
+      "is_critical": false
+    },
+    {
+      "order_hour": 1,
+      "total_orders": 523,
+      "delivered": 448,
+      "cancelled": 54,
+      "avg_delivery_time": 26.080357142857142,
+      "avg_distance": 2.5470363288718927,
+      "cancellation_rate": 10.325047801147228,
+      "demand_pct": 1.2509866768722941,
+      "is_peak": false,
+      "is_critical": false
+    },
+    {
+      "order_hour": 2,
+      "total_orders": 137,
+      "delivered": 120,
+      "cancelled": 14,
+      "avg_delivery_time": 25.975,
+      "avg_distance": 2.5465693430656935,
+      "cancellation_rate": 10.218978102189782,
+      "demand_pct": 0.32769631879828737,
+      "is_peak": false,
+      "is_critical": false
+    },
+    {
+      "order_hour": 3,
+      "total_orders": 152,
+      "delivered": 129,
+      "cancelled": 18,
+      "avg_delivery_time": 26.2015503875969,
+      "avg_distance": 2.5939144736842104,
+      "cancellation_rate": 11.842105263157894,
+      "demand_pct": 0.36357547779080057,
+      "is_peak": false,
+      "is_critical": false
+    },
+    {
+      "order_hour": 4,
+      "total_orders": 150,
+      "delivered": 125,
+      "cancelled": 19,
+      "avg_delivery_time": 25.744,
+      "avg_distance": 2.5745999999999998,
+      "cancellation_rate": 12.666666666666668,
+      "demand_pct": 0.35879158992513216,
+      "is_peak": false,
+      "is_critical": false
+    },
+    {
+      "order_hour": 5,
+      "total_orders": 111,
+      "delivered": 100,
+      "cancelled": 7,
+      "avg_delivery_time": 26.2,
+      "avg_distance": 2.560810810810811,
+      "cancellation_rate": 6.306306306306306,
+      "demand_pct": 0.2655057765445978,
+      "is_peak": false,
+      "is_critical": false
+    },
+    {
+      "order_hour": 6,
+      "total_orders": 114,
+      "delivered": 98,
+      "cancelled": 8,
+      "avg_delivery_time": 25.591836734693878,
+      "avg_distance": 2.503859649122807,
+      "cancellation_rate": 7.017543859649122,
+      "demand_pct": 0.2726816083431004,
+      "is_peak": false,
+      "is_critical": false
+    },
+    {
+      "order_hour": 7,
+      "total_orders": 540,
+      "delivered": 470,
+      "cancelled": 49,
+      "avg_delivery_time": 25.159574468085108,
+      "avg_distance": 2.4049444444444448,
+      "cancellation_rate": 9.074074074074074,
+      "demand_pct": 1.2916497237304758,
+      "is_peak": false,
+      "is_critical": false
+    },
+    {
+      "order_hour": 8,
+      "total_orders": 521,
+      "delivered": 450,
+      "cancelled": 49,
+      "avg_delivery_time": 26.448888888888888,
+      "avg_distance": 2.5158157389635316,
+      "cancellation_rate": 9.404990403071018,
+      "demand_pct": 1.2462027890066256,
+      "is_peak": false,
+      "is_critical": false
+    },
+    {
+      "order_hour": 9,
+      "total_orders": 546,
+      "delivered": 491,
+      "cancelled": 34,
+      "avg_delivery_time": 25.525458248472503,
+      "avg_distance": 2.446959706959707,
+      "cancellation_rate": 6.227106227106227,
+      "demand_pct": 1.3060013873274812,
+      "is_peak": false,
+      "is_critical": false
+    },
+    {
+      "order_hour": 10,
+      "total_orders": 521,
+      "delivered": 453,
+      "cancelled": 47,
+      "avg_delivery_time": 25.894039735099337,
+      "avg_distance": 2.599309021113244,
+      "cancellation_rate": 9.021113243761997,
+      "demand_pct": 1.2462027890066256,
+      "is_peak": false,
+      "is_critical": false
+    },
+    {
+      "order_hour": 11,
+      "total_orders": 4666,
+      "delivered": 4157,
+      "cancelled": 330,
+      "avg_delivery_time": 25.91460187635314,
+      "avg_distance": 2.49845263609087,
+      "cancellation_rate": 7.072438919845691,
+      "demand_pct": 11.160810390604444,
+      "is_peak": true,
+      "is_critical": false
+    },
+    {
+      "order_hour": 12,
+      "total_orders": 4933,
+      "delivered": 4372,
+      "cancelled": 366,
+      "avg_delivery_time": 29.499085086916743,
+      "avg_distance": 2.486438272856274,
+      "cancellation_rate": 7.419420231096696,
+      "demand_pct": 11.79945942067118,
+      "is_peak": true,
+      "is_critical": true
+    },
+    {
+      "order_hour": 13,
+      "total_orders": 3829,
+      "delivered": 3368,
+      "cancelled": 307,
+      "avg_delivery_time": 29.29334916864608,
+      "avg_distance": 2.459627840167146,
+      "cancellation_rate": 8.017759206059024,
+      "demand_pct": 9.158753318822207,
+      "is_peak": true,
+      "is_critical": true
+    },
+    {
+      "order_hour": 14,
+      "total_orders": 1579,
+      "delivered": 1360,
+      "cancelled": 145,
+      "avg_delivery_time": 25.71323529411765,
+      "avg_distance": 2.4413077897403417,
+      "cancellation_rate": 9.183027232425585,
+      "demand_pct": 3.7768794699452246,
+      "is_peak": false,
+      "is_critical": false
+    },
+    {
+      "order_hour": 15,
+      "total_orders": 754,
+      "delivered": 656,
+      "cancelled": 64,
+      "avg_delivery_time": 25.17530487804878,
+      "avg_distance": 2.345417771883289,
+      "cancellation_rate": 8.488063660477453,
+      "demand_pct": 1.8035257253569976,
+      "is_peak": false,
+      "is_critical": false
+    },
+    {
+      "order_hour": 16,
+      "total_orders": 529,
+      "delivered": 465,
+      "cancelled": 46,
+      "avg_delivery_time": 25.698924731182796,
+      "avg_distance": 2.481701323251418,
+      "cancellation_rate": 8.695652173913043,
+      "demand_pct": 1.2653383404692993,
+      "is_peak": false,
+      "is_critical": false
+    },
+    {
+      "order_hour": 17,
+      "total_orders": 514,
+      "delivered": 439,
+      "cancelled": 47,
+      "avg_delivery_time": 25.797266514806378,
+      "avg_distance": 2.51363813229572,
+      "cancellation_rate": 9.14396887159533,
+      "demand_pct": 1.2294591814767861,
+      "is_peak": false,
+      "is_critical": false
+    },
+    {
+      "order_hour": 18,
+      "total_orders": 4788,
+      "delivered": 4198,
+      "cancelled": 390,
+      "avg_delivery_time": 25.788947117675082,
+      "avg_distance": 2.464154135338346,
+      "cancellation_rate": 8.145363408521304,
+      "demand_pct": 11.452627550410218,
+      "is_peak": true,
+      "is_critical": false
+    },
+    {
+      "order_hour": 19,
+      "total_orders": 5001,
+      "delivered": 4401,
+      "cancelled": 401,
+      "avg_delivery_time": 29.655305612360827,
+      "avg_distance": 2.481744651069786,
+      "cancellation_rate": 8.018396320735853,
+      "demand_pct": 11.962111608103907,
+      "is_peak": true,
+      "is_critical": true
+    },
+    {
+      "order_hour": 20,
+      "total_orders": 5069,
+      "delivered": 4485,
+      "cancelled": 395,
+      "avg_delivery_time": 29.378818283166108,
+      "avg_distance": 2.4652170053264943,
+      "cancellation_rate": 7.7924639968435585,
+      "demand_pct": 12.124763795536634,
+      "is_peak": true,
+      "is_critical": true
+    },
+    {
+      "order_hour": 21,
+      "total_orders": 3640,
+      "delivered": 3192,
+      "cancelled": 298,
+      "avg_delivery_time": 29.42982456140351,
+      "avg_distance": 2.4918502747252744,
+      "cancellation_rate": 8.186813186813186,
+      "demand_pct": 8.70667591551654,
+      "is_peak": true,
+      "is_critical": true
+    },
+    {
+      "order_hour": 22,
+      "total_orders": 1746,
+      "delivered": 1540,
+      "cancelled": 144,
+      "avg_delivery_time": 26.036363636363635,
+      "avg_distance": 2.4672852233676976,
+      "cancellation_rate": 8.24742268041237,
+      "demand_pct": 4.176334106728538,
+      "is_peak": false,
+      "is_critical": false
+    },
+    {
+      "order_hour": 23,
+      "total_orders": 940,
+      "delivered": 820,
+      "cancelled": 89,
+      "avg_delivery_time": 25.440243902439025,
+      "avg_distance": 2.435468085106383,
+      "cancellation_rate": 9.46808510638298,
+      "demand_pct": 2.2484272968641617,
+      "is_peak": false,
+      "is_critical": false
+    }
+  ],
+  "weekday_analysis": [
+    {
+      "order_weekday": "Monday",
+      "total_orders": 5509,
+      "avg_delivery_time": 27.736363636363638,
+      "cancelled": 455,
+      "cancellation_rate": 8.259212198221093,
+      "weekday_num": 0
+    },
+    {
+      "order_weekday": "Tuesday",
+      "total_orders": 5618,
+      "avg_delivery_time": 27.612310797174572,
+      "cancelled": 417,
+      "cancellation_rate": 7.422570309718761,
+      "weekday_num": 1
+    },
+    {
+      "order_weekday": "Wednesday",
+      "total_orders": 5415,
+      "avg_delivery_time": 27.68241248418389,
+      "cancelled": 459,
+      "cancellation_rate": 8.476454293628809,
+      "weekday_num": 2
+    },
+    {
+      "order_weekday": "Thursday",
+      "total_orders": 5586,
+      "avg_delivery_time": 27.649724433557868,
+      "cancelled": 442,
+      "cancellation_rate": 7.912638739706408,
+      "weekday_num": 3
+    },
+    {
+      "order_weekday": "Friday",
+      "total_orders": 5418,
+      "avg_delivery_time": 27.957052631578946,
+      "cancelled": 431,
+      "cancellation_rate": 7.954964931709117,
+      "weekday_num": 4
+    },
+    {
+      "order_weekday": "Saturday",
+      "total_orders": 8363,
+      "avg_delivery_time": 27.93788903924222,
+      "cancelled": 665,
+      "cancellation_rate": 7.951691976563434,
+      "weekday_num": 5
+    },
+    {
+      "order_weekday": "Sunday",
+      "total_orders": 5898,
+      "avg_delivery_time": 27.777564717162033,
+      "cancelled": 482,
+      "cancellation_rate": 8.172261783655477,
+      "weekday_num": 6
+    }
+  ],
+  "zone_analysis": [
+    {
+      "delivery_location": "Palermo",
+      "orders": 5575,
+      "avg_delivery_time": 27.51784753363229,
+      "p90": 42.0,
+      "avg_distance": 2.4342340807174887,
+      "cancel_rate": 7.341650671785029,
+      "is_bottleneck": false
+    },
+    {
+      "delivery_location": "Recoleta",
+      "orders": 4269,
+      "avg_delivery_time": 27.367533380182714,
+      "p90": 41.0,
+      "avg_distance": 2.4137690325603183,
+      "cancel_rate": 8.205443012072847,
+      "is_bottleneck": false
+    },
+    {
+      "delivery_location": "Belgrano",
+      "orders": 3795,
+      "avg_delivery_time": 27.922793148880107,
+      "p90": 42.0,
+      "avg_distance": 2.48133465085639,
+      "cancel_rate": 8.532658693652253,
+      "is_bottleneck": false
+    },
+    {
+      "delivery_location": "Caballito",
+      "orders": 2643,
+      "avg_delivery_time": 27.61861520998865,
+      "p90": 42.0,
+      "avg_distance": 2.4117101778282253,
+      "cancel_rate": 8.601793424111591,
+      "is_bottleneck": false
+    },
+    {
+      "delivery_location": "Puerto Madero",
+      "orders": 2331,
+      "avg_delivery_time": 27.8013728013728,
+      "p90": 42.0,
+      "avg_distance": 2.491619476619477,
+      "cancel_rate": 8.758852031308237,
+      "is_bottleneck": false
+    },
+    {
+      "delivery_location": "Almagro",
+      "orders": 2313,
+      "avg_delivery_time": 27.716817985300477,
+      "p90": 42.0,
+      "avg_distance": 2.472401642888024,
+      "cancel_rate": 8.585476550680788,
+      "is_bottleneck": false
+    },
+    {
+      "delivery_location": "Villa Crespo",
+      "orders": 2259,
+      "avg_delivery_time": 27.620628596724213,
+      "p90": 41.0,
+      "avg_distance": 2.466383355467021,
+      "cancel_rate": 7.616804083235179,
+      "is_bottleneck": false
+    },
+    {
+      "delivery_location": "San Telmo",
+      "orders": 2017,
+      "avg_delivery_time": 28.313336638572135,
+      "p90": 43.0,
+      "avg_distance": 2.5654214179474466,
+      "cancel_rate": 8.58257477243173,
+      "is_bottleneck": false
+    },
+    {
+      "delivery_location": "Flores",
+      "orders": 1933,
+      "avg_delivery_time": 28.065183652353856,
+      "p90": 42.0,
+      "avg_distance": 2.5368391101914125,
+      "cancel_rate": 7.678244972577697,
+      "is_bottleneck": false
+    },
+    {
+      "delivery_location": "Núñez",
+      "orders": 1905,
+      "avg_delivery_time": 28.454068241469816,
+      "p90": 44.0,
+      "avg_distance": 2.5793622047244096,
+      "cancel_rate": 7.18232044198895,
+      "is_bottleneck": false
+    },
+    {
+      "delivery_location": "Villa Urquiza",
+      "orders": 1599,
+      "avg_delivery_time": 28.1588492808005,
+      "p90": 43.0,
+      "avg_distance": 2.5234834271419637,
+      "cancel_rate": 7.230255839822025,
+      "is_bottleneck": false
+    },
+    {
+      "delivery_location": "Barracas",
+      "orders": 1568,
+      "avg_delivery_time": 27.5452806122449,
+      "p90": 42.0,
+      "avg_distance": 2.4493494897959183,
+      "cancel_rate": 7.804604154969118,
+      "is_bottleneck": false
+    },
+    {
+      "delivery_location": "La Boca",
+      "orders": 1551,
+      "avg_delivery_time": 27.758220502901352,
+      "p90": 42.0,
+      "avg_distance": 2.516834300451322,
+      "cancel_rate": 7.876712328767123,
+      "is_bottleneck": false
+    },
+    {
+      "delivery_location": "Chacarita",
+      "orders": 1547,
+      "avg_delivery_time": 27.70135746606335,
+      "p90": 41.0,
+      "avg_distance": 2.4862702003878474,
+      "cancel_rate": 7.710011507479862,
+      "is_bottleneck": false
+    },
+    {
+      "delivery_location": "Colegiales",
+      "orders": 1486,
+      "avg_delivery_time": 28.06393001345895,
+      "p90": 44.0,
+      "avg_distance": 2.5537348586810227,
+      "cancel_rate": 8.357857563272514,
+      "is_bottleneck": false
+    }
+  ]
+}

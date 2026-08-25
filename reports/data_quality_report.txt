@@ -1,0 +1,116 @@
+======================================================================
+DATA QUALITY REPORT - Mobility & Delivery Analytics
+======================================================================
+
+[ORDERS] Filas raw: 42170 | Columnas: ['order_id', 'customer_id', 'driver_id', 'pickup_location', 'delivery_location', 'order_time', 'pickup_time', 'delivery_time', 'distance_km', 'order_value', 'delivery_fee', 'status']
+  Nulls por columna:
+order_id                0
+customer_id             0
+driver_id            1728
+pickup_location         0
+delivery_location      80
+order_time              0
+pickup_time          2937
+delivery_time        5037
+distance_km           100
+order_value            40
+delivery_fee            0
+status                  0
+  Duplicados exactos (todas las columnas): 169
+  Filas con order_id duplicado: 340 (0.81%)
+  Status únicos: {'Delivered': 37133, 'Cancelled': 3365, 'In Transit': 1027, 'Pending': 645}
+  Distancias negativas: 85 (0.20%)
+  Distancias absurdas >50km: 45
+  order_value <=0: 45
+  pickup_time < order_time: 67
+  delivery_time < pickup_time: 52
+  delivery_time < order_time: 42
+  Delivered sin delivery_time: 40
+  Cancelled con delivery_time: 40
+  Delivered sin driver_id: 103
+  Delivered con distance null: 91
+
+[CUSTOMERS] Filas: 3500 | Nulls:
+customer_id               0
+name                      0
+email                    20
+phone                     0
+signup_date               0
+zone                     15
+segment                   0
+total_orders_historic     0
+  Duplicados: 0
+  customer_id duplicados: 0
+
+[DRIVERS] Filas: 180 | Nulls:
+driver_id                    0
+name                         0
+vehicle_type                 5
+hire_date                    0
+zone_base                    0
+rating_avg_historic          0
+total_deliveries_historic    0
+status                       0
+  Duplicados: 0
+
+[PAYMENTS] Filas: 42220 | Nulls:
+payment_id         0
+order_id           0
+customer_id        0
+payment_method    60
+amount             0
+status             0
+payment_time       0
+  Duplicados exactos: 56
+  payment_id duplicados: 220
+  Status: {'Completed': 35068, 'Refunded': 4338, 'Failed': 1634, 'Pending': 1180}
+  Pagos con order_id huérfano: 0
+
+[RATINGS] Filas: 31618 | Nulls:
+rating_id         0
+order_id          0
+customer_id       0
+driver_id       101
+rating            0
+comment        3208
+rated_at          0
+  Duplicados exactos: 25
+  Ratings inválidos (fuera 1-5): 35 (0.11%)
+  Distribución rating:
+rating
+0        10
+1         4
+2        20
+3       806
+4      7674
+5     23079
+6        12
+10       13
+  Ratings asociados a órdenes Cancelled: 30 (inconsistente)
+
+[LOCATIONS] Filas: 15 | Nulls:
+location_id          0
+zone                 0
+district             0
+lat                  0
+lon                  0
+is_restaurant_hub    0
+avg_traffic_index    0
+
+======================================================================
+LIMPIEZA
+======================================================================
+Orders: eliminados 170 duplicados por order_id -> 42000 filas
+  Distancias negativas/absurdas y order_value<=0 puestos a NaN
+  Timestamps inválidos corregidos a NaT: pickup 67, delivery 52
+  Delivered sin delivery_time (a eliminar por inconsistencia): 92
+  Cancelled con delivery_time limpiado: 40
+  Delivered sin driver eliminado: 101 -> 41807 filas
+  Delivery times absurdos (>180 o <5 min): 0 -> puestos a NaN y fila conservada para análisis pero excluida de promedio
+
+Orders limpio final: 41807 filas (de 42170)
+  Columnas finales: ['order_id', 'customer_id', 'driver_id', 'pickup_location', 'delivery_location', 'order_time', 'pickup_time', 'delivery_time', 'distance_km', 'order_value', 'delivery_fee', 'status', 'delivery_time_mins', 'pickup_wait_mins', 'order_date', 'order_hour', 'order_weekday', 'order_month', 'weekday_num']
+Customers limpio: 3500 filas
+Drivers limpio: 180 filas
+Payments limpio: 42000 filas
+Ratings limpio: 31253 filas
