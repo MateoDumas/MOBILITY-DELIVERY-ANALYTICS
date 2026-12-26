@@ -9,6 +9,8 @@
 ![Status](https://img.shields.io/badge/Status-Complete-10B981?style=flat)
 ![No ML](https://img.shields.io/badge/ML-No_ML-F59E0B?style=flat)
 
+![Delivery dashboard with KPIs and a heatmap of demand by zone and hour](docs/dashboard.png)
+
 ---
 
 ## Business Problem
